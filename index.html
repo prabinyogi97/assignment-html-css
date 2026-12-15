@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Create your account</h1>
+    <p class="subtitle">Fill in the details below. All fields are required.</p>
+
+    <form action="#" method="post">
+
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" required minlength="2" maxlength="60"
+             pattern="[A-Za-z .'\-]+" title="Use letters only.">
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" required placeholder="name@example.com">
+
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" name="phone" required
+             pattern="[0-9]{10}" title="Enter a 10-digit phone number." placeholder="9800000000">
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" required min="18" max="100">
+
+      <label for="country">Country</label>
+      <select id="country" name="country" required>
+        <option value="">Select a country</option>
+        <option>Nepal</option>
+        <option>India</option>
+        <option>United Kingdom</option>
+        <option>United States</option>
+        <option>Other</option>
+      </select>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required minlength="8"
+             pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}"
+             title="At least 8 characters, including a letter and a number.">
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label class="inline"><input type="radio" name="gender" value="female" required> Female</label>
+        <label class="inline"><input type="radio" name="gender" value="male"> Male</label>
+        <label class="inline"><input type="radio" name="gender" value="other"> Other</label>
+      </fieldset>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required minlength="10"
+                placeholder="Tell us a little about yourself"></textarea>
+
+      <label class="inline terms">
+        <input type="checkbox" name="terms" required>
+        I agree to the terms and conditions
+      </label>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>
